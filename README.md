@@ -1,5 +1,8 @@
 # Bitcoin Price Prediction using LSTM
 
+> Case study: [febin-renu.vercel.app/work/bitcoin-lstm](https://febin-renu.vercel.app/work/bitcoin-lstm)  
+> Part of the portfolio of [Febin K Renu](https://febin-renu.vercel.app).
+
 ## Overview
 
 This project focuses on predicting the price of Bitcoin using Long Short-Term Memory (LSTM) networks. LSTM is a type of recurrent neural network (RNN) that is well-suited for time series forecasting tasks due to its ability to learn long-term dependencies. The project involves data preprocessing, building an LSTM model, training the model on historical Bitcoin price data, and evaluating its performance.
